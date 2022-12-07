@@ -1,6 +1,6 @@
 ## Screen operations
 
-Once a canvas has been [created]() several things can be done to manipulate the whole screen.
+Once a canvas has been [created](https://github.com/saiftynet/Term-Graille/wiki/The-Canvas) several things can be done to manipulate the whole screen.
 
 
 * `$canvas->clear()` clears the canvas.  This is different from `clearscreen()` which is exported by Term::Graille and clears the whole screen.
