@@ -1,5 +1,3 @@
-## Installation
-
 ### Manual Install
 
 * Create a temporary folder/directory and enter it
