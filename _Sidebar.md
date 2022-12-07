@@ -1,6 +1,6 @@
 ### [Home](https://github.com/saiftynet/Term-Graille/wiki)
 
-### [Installation]()
+### [Installation](https://github.com/saiftynet/Term-Graille/wiki/Installation)
 
 ### [The Canvas]()
 
