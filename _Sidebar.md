@@ -2,7 +2,7 @@
 
 ### [Installation](https://github.com/saiftynet/Term-Graille/wiki/Installation)
 
-### [The Canvas]()
+### [The Canvas](https://github.com/saiftynet/Term-Graille/wiki/The-Canvas)
 
 ### [Canvas Manipulation]()
 
