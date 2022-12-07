@@ -8,7 +8,7 @@ use strict; use warnings;
 use Term::Graille  qw/colour paint printAt cursorAt clearScreen border blockBlit block2braille pixelAt/;
 ```
 
-A new drawing area, or "canvas" can be created using Term Graille::new().  The width and height are pseudo pixel values.  The Graille canvas follows the Cartesian coordinate system with the 0,0 being at the bottom left corner of the canvas.
+A new drawing area, or "canvas" can be created using Term Graille::new().  The width and height are pseudo pixel values.  The Graille canvas follows the Cartesian coordinate system with the 0,0 being at the bottom left corner of the canvas.  Only the width and height are absolutely needed.
 
 ```
 my $canvas = Term::Graille->new(
@@ -18,7 +18,7 @@ my $canvas = Term::Graille->new(
     left=>4,
     borderStyle => "double",
     borderColour => "blue",
-    title => " PulseAudio ",
+    title => " Graille Application ",
     titleColour => "red",
   );
 ```
