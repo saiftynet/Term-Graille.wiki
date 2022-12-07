@@ -4,7 +4,7 @@
 
 ### [The Canvas](https://github.com/saiftynet/Term-Graille/wiki/The-Canvas)
 
-### [Canvas Manipulation]()
+### [Canvas operations](https://github.com/saiftynet/Term-Graille/wiki/Canvas-Operations)
 
 ### [Drawing Primitives]()
 
