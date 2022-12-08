@@ -37,7 +37,7 @@ valid colour (see below) the line will be drawn with that colour.
 `$canvas->varthick_line($x0,$y0,  $x1,$y1, $left,$argL, $right,$argR, $value);`  Uses Algorithm::Line::Bresenham to draw a variable thickness, defined by
 end points `$x0,$y0,$x1,$y1`) and thickness defined by two user defined functions, each function taking as arguments `arg<L|R>, $pos, $len`
 and returning thickness of the left and right sides
-of the line. The optional value C<$value> sets or unsets the pixels.
+of the line. The optional value `$value` sets or unsets the pixels.
 If C<$value> is a valid colour (see below) the line will be drawn with that colour.
 
 `$canvas->polyline($x1,$y1,....,$xn,$yn,$value)`   Uses Algorithm::Line::Bresenham to draw a poly line, form a sequences of points. The optional value `$value` sets or unsets the pixels. If `$value` is a valid colour (see below) the line will be drawn with that colour.
