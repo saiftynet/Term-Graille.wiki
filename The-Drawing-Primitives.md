@@ -4,8 +4,6 @@ Taking advantage to the pseudo-pixel graphics capability, there are several comm
 
 `$canvas->pixel($x,$y)`  Gets the pixel value at `$x,$y`
 
-`$canvas->clear()`  Re-initialises the canvas with blank braille characters
-
 `$canvas->line($x1,$y1,$x2,$y2,$value)` 
 Uses Algorithm::Line::Bresenham to draw a line from `$x1,$y1` to `$x2,$y2`.
 The optional value `$value` sets or unsets the pixels. If `$value` is a 
@@ -54,9 +52,3 @@ C<$wrap> is a true value, the screen wraps around.
 `$canvas<blockBlit($block,$gridX, $gridY)>` Allows blitting a 2d arrays to a grid location in the canvas.  Useful for 
 printing using a Graille font.
 
-`$canvas->exportCanvas($filename)` , `$canvas->importCanvas($filename,[$toBuffer])`
-This allows the loading and unloading of a canvas from a file.  There is
-no checking of the dimension of the canvas being imported at the moment.
-Import can be direct to the canvas, the function return the loaded data
-as an ArrayRef, the optional `$toBuffer` parameter, if true prevents 
-loading the data onto the canvas.
