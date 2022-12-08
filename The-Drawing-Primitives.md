@@ -42,13 +42,6 @@ If C<$value> is a valid colour (see below) the line will be drawn with that colo
 
 `$canvas->polyline($x1,$y1,....,$xn,$yn,$value)`   Uses Algorithm::Line::Bresenham to draw a poly line, form a sequences of points. The optional value `$value` sets or unsets the pixels. If `$value` is a valid colour (see below) the line will be drawn with that colour.
 
-`$canvas->scroll($direction,$wrap)`    
-Scrolls in `$direction`.  $direction may be
-"l", "left", "r","right", "u","up","d", "down". 
-Beacuse of the use of Braille characters, up/down scrolling is 4 pixels 
-at a time, whereas left right scrolling is 2 pixels at a time. If 
-C<$wrap> is a true value, the screen wraps around.
-
 `$canvas<blockBlit($block,$gridX, $gridY)>` Allows blitting a 2d arrays to a grid location in the canvas.  Useful for 
 printing using a Graille font.
 
