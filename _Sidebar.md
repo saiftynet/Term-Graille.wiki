@@ -6,7 +6,7 @@
 
 ### [Canvas operations](https://github.com/saiftynet/Term-Graille/wiki/Canvas-Operations)
 
-### [Drawing Primitives]()
+### [Drawing Primitives](https://github.com/saiftynet/Term-Graille/wiki/The-Drawing-Primitives)
 
 ### [Fonts]()
 
