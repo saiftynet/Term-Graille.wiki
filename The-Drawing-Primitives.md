@@ -1,6 +1,6 @@
 Taking advantage to the pseudo-pixel graphics capability, there are several commands available and a Turtle/Logo Graphics scripting.
 
-`<$canvas-E<gt>unset($x,$y)` Sets the pixel value at C<$x,$y> to blank 
+`<$canvas->unset($x,$y)` Sets the pixel value at C<$x,$y> to blank 
 
 `$canvas->pixel($x,$y)`  Gets the pixel value at C<$x,$y>
 
