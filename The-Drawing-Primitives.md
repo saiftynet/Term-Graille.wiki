@@ -6,8 +6,6 @@ Taking advantage to the pseudo-pixel graphics capability, there are several comm
 
 `$canvas->clear()`  Re-initialises the canvas with blank braille characters
 
-### Pixel plotting primitives for shapes using Bresenham (Algorithm::Line::Bresenham)
-
 `$canvas->line($x1,$y1,$x2,$y2,$value)` 
 Uses Algorithm::Line::Bresenham to draw a line from C<$x1,$y1> to C<$x2,$y2>.
 The optional value C<$value> sets or unsets the pixels. If C<$value> is a 
