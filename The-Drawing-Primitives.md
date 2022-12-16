@@ -1,5 +1,8 @@
 Taking advantage to the pseudo-pixel graphics capability, there are several commands available and a Turtle/Logo Graphics scripting.
 
+
+`$canvas->unset($x,$y, $value)` Sets the pixel value at `$x,$y` if the $value is a ture value. If it is a colour then the pixel adopts the colour...BUT this colour bleeds into subsequent characters in the row....unless steps are taken to avoid this.  It may be possible to address this at the cost of a reduced performance.  For now Term::Graille does not do this
+
 `$canvas->unset($x,$y)` Sets the pixel value at `$x,$y` to blank 
 
 `$canvas->pixel($x,$y)`  Gets the pixel value at `$x,$y`
