@@ -10,7 +10,7 @@
 
 ### [Text and Text Decorations](https://github.com/saiftynet/Term-Graille/wiki/Text-and-Text-Decorations)
 
-### [Fonts]()
+### [Fonts](https://github.com/saiftynet/Term-Graille/wiki/Fonts)
 
 ### [Interaction]()
 
