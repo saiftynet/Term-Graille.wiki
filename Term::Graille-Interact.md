@@ -1,3 +1,16 @@
 Applications, even terminal ones benefit from interaction.  Typical terminal applications are can be 1) called with a set of options which specify mode of operation, 2) use STDIN for user data entry, 3) may optionally present a prompt or set of options.  Those that use Curses or Tickit have more powerful options.  Interaction in Term::Graille applications use Term::ReadKey for the interactions.  This way keyp[resses directly affect the the operation while the program is running.  The Keyboard is queried several times a second and the running programme reacts to the key presses.  Unlike Event driven applications (like thoae using Curses and Tickit), this is a simpler method, not reliant on threads and has minimal external dependencies.
 
 Several components are required to achieve this.
+
+### Internal operation
+
+1) Term::ReadKey is dependency, and is used to query the Keyboard
+2) Time::HiRes is another dependency and is used to allow fractional second querying
+3) Term::Graille::Interact creates an object that uses the above two.
+> * It captures the Key presses
+> * Using the key pressed it has an internal dispatcher that calls a function based on the Key pressed.
+> * It has an internal variable store that can be used to set parameters to pass to these functions
+> * The dispatch table can be over-ridden by Objects (like widgets) which if activated may trap some of the keys
+> * The Interact object can load, activate, deactivate these external widgets (like menus, and file selectors)
+
+### How to use Term::Graille::Interact
