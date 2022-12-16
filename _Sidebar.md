@@ -14,7 +14,7 @@
 
 ### [Interaction](https://github.com/saiftynet/Term-Graille/wiki/Term::Graille-Interact)
 
-### [The Menu](The_Menu)
+### [The Menu](https://github.com/saiftynet/Term-Graille/wiki/The_Menu)
 
 ### [Textarea]()
 
