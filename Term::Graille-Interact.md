@@ -16,7 +16,7 @@ Several components are required to achieve this.
 
 ### How to use `Term::Graille::Interact`
 
-At its simplest Terrm::Graille Interact is used like any other Perl Module: the module is `use`d, then a `new` instance created, then the module is activated.
+At its simplest Terrm::Graille Interact is used like any other Perl Module: the module is `use`d, then a `new` instance created, then key actions defined, then the module is activated.
 
 ```
 use Term::Graille;
