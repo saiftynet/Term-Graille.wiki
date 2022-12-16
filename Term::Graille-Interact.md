@@ -16,4 +16,20 @@ Several components are required to achieve this.
 
 ### How to use `Term::Graille::Interact`
 
-At its simplest Terrm::Graille Interact
+At its simplest Terrm::Graille Interact is used like any other Perl Module: the module is `use`d, then a `new` instance created, then the module is activated.
+
+```
+use Term::Graille;
+use Term::Graille::Interact;
+
+my $io=Term::Graille::Interact->new();
+
+$io->addAction(                             # add action for key press
+                    "Am",                   # Am is returned for up arrow
+                   {note=>"up arrow:cursor up ",       # a note for help subsystem
+                    proc=>sub{my $self,@args)=@_ ...}  # the action
+                    } ); 	
+
+$io->run();         # start trapping keypresses
+
+```
