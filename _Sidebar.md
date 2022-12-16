@@ -14,11 +14,11 @@
 
 ### [Interaction](https://github.com/saiftynet/Term-Graille/wiki/Term::Graille-Interact)
 
+### [The Menu](The_Menu)
+
 ### [Textarea]()
 
 ### [Audio]()
-
-### [The Menu]()
 
 ### [Dialog Boxes]()
 
