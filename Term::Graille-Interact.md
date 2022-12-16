@@ -35,3 +35,17 @@ $io->addAction(                             # add action for key press
 $io->run();         # start trapping keypresses
 
 ```
+
+
+#### `io->addObject({objectId=>$objectId, object=>$object,actions=>$actions, trigger=>$trigger});`
+
+Adds an object that consumes Key presses.  Without this only the main program ("MAIN" traps and acts on Key presses.  These are typically widgets. if nn objectId is defined it makes one up (usually ~/o\d+/), actions are not generally required as they are defined in the widget object, and trigger is a key press that if pressed on the MAIN widget will activate the object.
+
+To add a [menu object]() for example one may use: -
+
+```
+$io->addObject(object => $menu,trigger=>"m");
+```
+
+
+
