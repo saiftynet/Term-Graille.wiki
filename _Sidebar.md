@@ -8,6 +8,8 @@
 
 ### [Drawing Primitives](https://github.com/saiftynet/Term-Graille/wiki/The-Drawing-Primitives)
 
+### [Text and Text Decorations](https://github.com/saiftynet/Term-Graille/wiki/Text_And_Text_Decorations)
+
 ### [Fonts]()
 
 ### [Interaction]()
