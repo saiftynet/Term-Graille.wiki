@@ -4,13 +4,16 @@ Several components are required to achieve this.
 
 ### Internal operation
 
-1) Term::ReadKey is dependency, and is used to query the Keyboard
-2) Time::HiRes is another dependency and is used to allow fractional second querying
-3) Term::Graille::Interact creates an object that uses the above two.
+1) `Term::ReadKey` is dependency, and is used to query the Keyboard
+2) `Time::HiRes` is another dependency and is used to allow fractional second querying
+3) `Term::Graille::Interact` creates an object that uses the above two.
 > * It captures the Key presses
 > * Using the key pressed it has an internal dispatcher that calls a function based on the Key pressed.
 > * It has an internal variable store that can be used to set parameters to pass to these functions
 > * The dispatch table can be over-ridden by Objects (like widgets) which if activated may trap some of the keys
 > * The Interact object can load, activate, deactivate these external widgets (like menus, and file selectors)
+> * If Debug mode is set, it emits the Keys pressed and the current active object on the screen at a position defined by `debug_pos` for this it needs `Term::Graille`
 
-### How to use Term::Graille::Interact
+### How to use `Term::Graille::Interact`
+
+At its simplest Terrm::Graille Interact
