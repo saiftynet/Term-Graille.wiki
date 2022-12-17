@@ -9,7 +9,7 @@ my $menu=new Term::Graille::Menu(  # no object offered so id will be o0
                  ["test","Death","Message","Input","Selector"],
                  "About"],
           redraw=>\&refreshScreen,        # this is the function that redraws the main window
-          dispatcher=>\&menuActions,      # this is the function that dispatches actions based on menu item selected
+          dispatcher=>\&menuDispatch,     # this is the function that dispatches actions based on menu item selected
           );
 
 ```
@@ -50,5 +50,45 @@ The redraw function is a function defined in the main program that (naturally) r
 ### The dispatcher
 
 This is a function the Menu object calls after the user has selected a menu Item.  Two items are passed to the dispatcher function: the string in the leaf and an ArrayRef that describes the bread crumb tgrail to the leaf (this is present to allow for multi[ple leafs with the same name). 
+
+There are many ways a dispatcher may work; all it has to to do is decide on the parameter supplied as the menu item is selected what action to perform.
+
+One way, for example is to use a number of `if` statements. Another is to use a `for` statement structured like a switch :- 
+
+```
+sub menuDispatch{
+   my ($action,$breadCrumds)=@_;
+   for ($action){
+      /Save/ and do { saveCurrentFile();last;}
+      /Load/ and do { loadNewFile();    last;}
+      #...etc
+      <defaulthaviour>
+   }
+}
+
+```
+
+Another way is to have dispatcher use a separate hashRef of subroutines;
+
+```
+my $menuActions={
+    Save => sub{ saveCurrentFile();},
+    Load => sub( loadNewFile(); },
+
+
+
+}
+
+sub menuDispatcher{
+   my ($action,$breadCrumbs)=@_;
+   if (exists $menuActions->{$action}){
+     $menuActions->{$action}->();
+   }
+   else {
+     printAt (2,60,$action);
+   }
+}
+
+```
 
 
