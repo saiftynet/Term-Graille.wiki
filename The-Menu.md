@@ -6,7 +6,6 @@ my $menu=new Term::Graille::Menu(  # no object offered so id will be o0
           menu=>[["File","New","Load","Insert","Save","Quit"],
                  ["Edit",["Select","All","Start","End"],["Selection","Copy","Cut","Paste"],"Search","Replace"],
                  ["Run","Logo","Perl","Python"],
-                 ["test","Death","Message","Input","Selector"],
                  "About"],
           redraw=>\&refreshScreen,        # this is the function that redraws the main window
           dispatcher=>\&menuDispatch,     # this is the function that dispatches actions based on menu item selected
@@ -23,7 +22,6 @@ Each item of the menu is either a string or an arrayRef. A string represent a le
 my $menuTree=[["File","New","Load","Insert","Save","Quit"],
                  ["Edit",["Select","All","Start","End"],["Selection","Copy","Cut","Paste"],"Search","Replace"],
                  ["Run","Logo","Perl","Python"],
-                 ["test","Death","Message","Input","Selector"],
                  "About"];
 ```
 
