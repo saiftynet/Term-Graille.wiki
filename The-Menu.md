@@ -62,7 +62,7 @@ sub menuDispatch{
       /Save/ and do { saveCurrentFile();last;}
       /Load/ and do { loadNewFile();    last;}
       #...etc
-      <defaulthaviour>
+      # behaviour for as-yet undefined actions can go here
    }
 }
 
@@ -74,9 +74,6 @@ Another way is to have dispatcher use a separate hashRef of subroutines;
 my $menuActions={
     Save => sub{ saveCurrentFile();},
     Load => sub( loadNewFile(); },
-
-
-
 }
 
 sub menuDispatcher{
