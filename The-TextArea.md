@@ -17,10 +17,11 @@ my $textarea=new Term::Graille::Textarea(%params);
           
 my $objId=$io->addObject(object => $textarea,trigger=>"e");
 # adding an object returns an Id, but the id can be set
+# the trigger is the key than is used to activate the textarea widget 
 
 $io->start($objId);  
 $io->run($objId); # if the object id is passed the object is active immediately
-  
+ 
 ```
 
 The optional parameters are: -
