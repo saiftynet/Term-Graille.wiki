@@ -5,10 +5,7 @@ It is added to an Interact object, and when activated captures key presses.
 ```
 use Term::Graille  qw/colour paint printAt cursorAt clearScreen border blockBlit block2braille pixelAt/;
 use Term::Graille::Interact ;
-use Term::Graille::Menu;
 use Term::Graille::Textarea;
-use Term::Graille::Selector;
-use Term::Graille::Dialog ;
 
 my $io=Term::Graille::Interact->new(); # create an Interact object
 $io->{debugCursor}=[22,45];            # optional, reports key presses
