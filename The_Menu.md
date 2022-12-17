@@ -1,0 +1,42 @@
+The Menu in Term::Graille::Menu is (probably) the simplest dropdown menu creation system possible on any platform.  It mimics a standard drop down menu found in many GUI Apps, and is navigated simply by the arrow keys and Enter.  It is a Term::Graille::Interact widget which means that is harnesses its key capture engine.
+
+A menu object is created using something like:-
+```
+my $menu=new Term::Graille::Menu(  # no object offered so id will be o0 
+          menu=>[["File","New","Load","Insert","Save","Quit"],
+                 ["Edit",["Select","All","Start","End"],["Selection","Copy","Cut","Paste"],"Search","Replace"],
+                 ["Run","Logo","Perl","Python"],
+                 ["test","Death","Message","Input","Selector"],
+                 "About"],
+          redraw=>\&refreshScreen,        # this is the function that redraws the main window
+          dispatcher=>\&menuActions,      # this is the function that dispatches actions based on menu item selected
+          );
+
+```
+
+### The Menu Tree
+
+You can see that the menu tree is created in a readable, intuitive manner.
+Each item of the menu is either a string or an arrayRef. A string represent a leaf in the menu tree and selecting a leak item immediately closes the menu, redraws the screen, calls the dispatcher with the leaf string and a breadcrumb ArrayRef.  An ArrayRef contains first the Branch Name, then is followed by strings or ArrayRefs.  so something like this:
+
+```
+my $menuTree=[["File","New","Load","Insert","Save","Quit"],
+                 ["Edit",["Select","All","Start","End"],["Selection","Copy","Cut","Paste"],"Search","Replace"],
+                 ["Run","Logo","Perl","Python"],
+                 ["test","Death","Message","Input","Selector"],
+                 "About"];
+```
+
+produces a menu tree like:
+
+```
+File      Edit                Run      Test   About
+New       Select->All         Logo     Death
+Load              Start       Perl     Message
+Insert            End         Python   Input
+Save      Selection->Copy              Selector
+Quit                 Cut
+                     Paste
+          Search
+          Replace
+```
