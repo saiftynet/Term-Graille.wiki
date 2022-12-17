@@ -20,7 +20,7 @@
 
 ### [Audio](https://github.com/saiftynet/Term-Graille/wiki/Audio)
 
-### [Dialog Boxes](https://github.com/saiftynet/Term-Graille/wiki/Dialog Boxes)
+### [Dialog Boxes](https://github.com/saiftynet/Term-Graille/wiki/Dialog-Boxes)
 
 ### [The Selector](https://github.com/saiftynet/Term-Graille/wiki/The-Selector)
 
