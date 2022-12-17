@@ -40,3 +40,15 @@ Quit                 Cut
           Search
           Replace
 ```
+
+Because the tree is structured like this one can easily create dynamically changing menus: For instance if you want be able to select from list of sound cards available, you could use `{"Select Card",<function_that_returns_available_cards()>]`
+
+### The redraw function
+
+The redraw function is a function defined in the main program that (naturally) redraws the main screen as the widget is drawn redrawn or removed
+
+### The dispatcher
+
+This is a function the Menu object calls after the user has selected a menu Item.  Two items are passed to the dispatcher function: the string in the leaf and an ArrayRef that describes the bread crumb tgrail to the leaf (this is present to allow for multi[ple leafs with the same name). 
+
+
