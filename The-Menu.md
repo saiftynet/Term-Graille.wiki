@@ -13,6 +13,8 @@ my $menu=new Term::Graille::Menu(  # no object offered so id will be o0
 
 ```
 
+
+
 ### The Menu Tree
 
 You can see that the menu tree is created in a readable, intuitive manner.
@@ -40,6 +42,9 @@ Quit                 Cut
 ```
 
 Because the tree is structured like this one can easily create dynamically changing menus: For instance if you want be able to select from list of sound cards available, you could use `{"Select Card",<function_that_returns_available_cards()>]`
+
+![image](https://user-images.githubusercontent.com/34284663/208269095-bab3b25f-15a4-4b30-b52d-b59d4a89f3b3.png)
+
 
 ### The redraw function
 
