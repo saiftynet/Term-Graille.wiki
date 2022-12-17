@@ -20,7 +20,7 @@ for (0..length $text){
 ![image](https://user-images.githubusercontent.com/34284663/206566241-2d1df946-2e18-43b2-9332-4ec6f71eeee3.png)
 
 
-* `my $grf=convertDG("$fontName.z80.asm");` Reads an ASM file as on Damien Guard's typography pages and returns a hashref
+* `my $grf=convertDG("$fontName.z80.asm");` Reads an ASM file as on [Damien Guard's typography pages](https://damieng.com/typography/zx-origins) and returns a hashref
 containing the extracted 8x8 fonts converted into 4x2 Braille characters.
 
 
