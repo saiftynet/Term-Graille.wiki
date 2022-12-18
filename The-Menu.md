@@ -1,3 +1,6 @@
+
+![menu](https://user-images.githubusercontent.com/34284663/185751328-f5b67fa4-c77d-40b0-ac3a-0c6c93239fae.gif)
+
 The Menu in Term::Graille::Menu is (probably) the simplest dropdown menu creation system possible on any platform.  It mimics a standard drop down menu found in many GUI Apps, and is navigated simply by the arrow keys and Enter.  It is a Term::Graille::Interact widget which means that is harnesses its key capture engine.
 
 A menu object is created using something like:-
