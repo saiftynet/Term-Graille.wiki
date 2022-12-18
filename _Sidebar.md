@@ -16,13 +16,13 @@
 
 ### [The Menu](https://github.com/saiftynet/Term-Graille/wiki/The-Menu)
 
-### [Textarea](https://github.com/saiftynet/Term-Graille/wiki/The-TextArea)
-
-### [Audio](https://github.com/saiftynet/Term-Graille/wiki/Audio)
-
 ### [Dialog Boxes](https://github.com/saiftynet/Term-Graille/wiki/Dialog-Boxes)
 
 ### [The Selector](https://github.com/saiftynet/Term-Graille/wiki/The-Selector)
+
+### [Textarea](https://github.com/saiftynet/Term-Graille/wiki/The-TextArea)
+
+### [Audio](https://github.com/saiftynet/Term-Graille/wiki/Audio)
 
 
 
