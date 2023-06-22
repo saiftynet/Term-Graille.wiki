@@ -24,5 +24,7 @@
 
 ### [Audio](https://github.com/saiftynet/Term-Graille/wiki/Audio)
 
+### [Notes](https://github.com/saiftynet/Term-Graille/wiki/Notes) 
+
 
 
