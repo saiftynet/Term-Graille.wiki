@@ -5,7 +5,7 @@
 Character encoding reflects dot position not the character it represents (phew)
 simple binary manipulation allows setting resetting of individual dots
 this is much higher performance than can be achieved in Drawille
-
+```
 ┏-┳-┓
 ┃1┃4┃
 ┣-╋-┫
@@ -15,7 +15,7 @@ this is much higher performance than can be achieved in Drawille
 ┣-╋-┫
 ┃7┃8┃
 ┗-┻-┛
-
+```
 Quarter block UTF8 characters
 No algorithmic relationship
 No blank character
